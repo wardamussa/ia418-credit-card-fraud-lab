@@ -1,0 +1,7 @@
+bin,network,issuer,bin_country,card_type
+40000001,Visa,Demo Bank Tanzania,TZ,Debit
+40000002,Visa,Demo Bank Kenya,KE,Debit
+40000003,Visa,Demo Bank UK,GB,Credit
+40000004,Visa,Demo Bank USA,US,Credit
+22230031,Mastercard,Demo Bank South Africa,ZA,Credit
+55555555,Mastercard,Demo Bank Germany,DE,Credit
